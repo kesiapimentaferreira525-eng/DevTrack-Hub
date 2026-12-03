@@ -1,0 +1,15 @@
+services:
+  mysql:
+    image: mysql:8.4
+    container_name: devtrack-mysql
+    environment:
+      MYSQL_DATABASE: devtrack
+      MYSQL_USER: devtrack
+      MYSQL_PASSWORD: devtrack
+      MYSQL_ROOT_PASSWORD: root
+    ports:
+      - "3306:3306"
+    volumes:
+      - devtrack-mysql-data:/var/lib/mysql
+volumes:
+  devtrack-mysql-data:

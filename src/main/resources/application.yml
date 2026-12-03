@@ -1,0 +1,19 @@
+server:
+  port: ${SERVER_PORT:8083}
+spring:
+  datasource:
+    url: ${DEVTRACK_DB_URL:jdbc:mysql://localhost:3306/devtrack}
+    username: ${DEVTRACK_DB_USER:devtrack}
+    password: ${DEVTRACK_DB_PASSWORD:devtrack}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  flyway:
+    enabled: true
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+app:
+  cors:
+    allowed-origins: http://localhost:4200
